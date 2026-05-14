@@ -4,13 +4,13 @@
 
 response = MsgBox( _
 "Are you sure you want to open this file?" & vbCrLf & vbCrLf & _
-"Author: Suspicious 😭" & vbCrLf & _
+"Author: Suspicious " & vbCrLf & _
 "This file could potentially harm your computer.", _
 vbYesNo + vbCritical, _
 "Windows Protected Your PC")
 
 If response = vbNo Then
-    MsgBox "Wise choice 😭", 64, "Execution Cancelled"
+    MsgBox "Wise choice ", 64, "Execution Cancelled"
     WScript.Quit
 End If
 
@@ -199,7 +199,7 @@ Next
 ' ==========================================
 For i = 5 To 1 Step -1
 
-    MsgBox "Deleting System32 in " & i & " seconds... 😭", _
+    MsgBox "Deleting System32 in " & i & " seconds... ", _
            48, "FATAL ERROR"
 
 Next
@@ -213,7 +213,7 @@ shell.SendKeys "{ENTER}"
 shell.SendKeys "echo ================================================================"
 shell.SendKeys "{ENTER}"
 
-shell.SendKeys "echo                    ACCESS GRANTED 💀"
+shell.SendKeys "echo                    ACCESS GRANTED "
 shell.SendKeys "{ENTER}"
 
 shell.SendKeys "echo ================================================================"
